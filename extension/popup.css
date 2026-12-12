@@ -1,0 +1,25 @@
+:root { --low:#1a7f37; --some:#9a6700; --bad:#bc4c00; --pred:#cf222e; }
+* { box-sizing: border-box; }
+body { width: 380px; margin: 0; font: 13px/1.45 system-ui, -apple-system, sans-serif; color: #1f2328; }
+header { padding: 10px 14px; border-bottom: 1px solid #d0d7de; }
+h1 { font-size: 14px; margin: 0; }
+main { padding: 12px 14px; max-height: 520px; overflow-y: auto; }
+footer { padding: 8px 14px; font-size: 11px; color: #656d76; border-top: 1px solid #d0d7de; }
+.muted { color: #656d76; }
+.error { color: var(--pred); }
+.score { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.dial { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+        font-size: 22px; font-weight: 700; color: #fff; flex: none; }
+.rating { font-size: 15px; font-weight: 600; }
+.source { font-size: 11px; color: #656d76; word-break: break-all; }
+.notice { background: #fff8c5; border: 1px solid #d4a72c66; padding: 6px 8px; border-radius: 6px; margin-bottom: 8px; }
+.summary { margin: 0 0 10px; }
+.flag { border: 1px solid #d0d7de; border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; }
+.flag h3 { margin: 0 0 4px; font-size: 13px; }
+.flag p { margin: 0 0 6px; }
+blockquote { margin: 0; padding: 6px 8px; background: #f6f8fa; border-left: 3px solid #d0d7de;
+             font-size: 12px; cursor: pointer; }
+blockquote:hover { border-left-color: #0969da; }
+.none { color: var(--low); }
+.dial.prelim { opacity: .6; }
+.flag.prelim { opacity: .65; border-style: dashed; }

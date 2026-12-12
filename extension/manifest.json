@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Fine Print Check",
+  "version": "0.1.0",
+  "description": "Checks terms of service and privacy policies for things you should know, with quotes.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "Check the fine print" }
+}

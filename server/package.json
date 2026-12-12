@@ -1,0 +1,13 @@
+{
+  "name": "tos-scanner-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "zod": "^4.6.7"
+  }
+}
